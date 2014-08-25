@@ -1,6 +1,6 @@
 ### Things todo:
 ####Join the google group
-* https://groups.google.com/forum/#!forum/c3l-java-2013/join
+* https://groups.google.com/forum/#!forum/c3l-java-1416/join
 * https://groups.google.com/forum/#!forum/gtug-stockholm/join - GTUG Stockholm
 
 ####Download and install sublime text 2
