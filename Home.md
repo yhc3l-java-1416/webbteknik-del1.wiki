@@ -1,3 +1,3 @@
 Welcome to the webbteknik-del1 wiki!
 
-[Sublime text 3](http://www.sublimetext.com/3)
+[Setting up your machine](https://github.com/yhc3l-java-1416/webbteknik-del1/wiki/Setting-up-your-machine)
