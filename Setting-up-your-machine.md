@@ -6,7 +6,9 @@
 ####Download and install sublime text 2
 * [Sublime text 3](http://www.sublimetext.com/3)
 * Create a terminal shortcut for sublime text 3 
-```sudo ln -s "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" /bin/subl ```
+```
+sudo ln -s "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" /bin/subl 
+```
 * [Install sublime package control](https://sublime.wbond.net/installation)
 
 ####Download and install chrome
