@@ -5,3 +5,5 @@
 [Mozilla css guide](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started?redirectlocale=en-US&redirectslug=CSS%2FGetting_Started)
 
 [Lea Verou css guru blog] (http://lea.verou.me/)
+
+[CSS filter example] (http://html5-demos.appspot.com/static/css/filters/index.html)
