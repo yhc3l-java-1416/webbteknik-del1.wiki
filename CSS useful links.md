@@ -7,3 +7,7 @@
 [Lea Verou css guru blog] (http://lea.verou.me/)
 
 [CSS filter example] (http://html5-demos.appspot.com/static/css/filters/index.html)
+
+[Google fonts](https://www.google.com/fonts)
+
+[Bootstrap] (http://getbootstrap.com/)
