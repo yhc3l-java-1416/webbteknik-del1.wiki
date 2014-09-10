@@ -8,6 +8,8 @@
 
 [CSS filter example] (http://html5-demos.appspot.com/static/css/filters/index.html)
 
+[CSS flexbox] (http://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
 [Google fonts](https://www.google.com/fonts)
 
 [Bootstrap] (http://getbootstrap.com/)
