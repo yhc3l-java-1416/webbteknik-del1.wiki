@@ -38,7 +38,7 @@ We will now create a new theme with some cool git features.
 
 `subl themes/doubleended.zsh-theme`
 
-The terminal command above will create a new empty theme called doubleended. We now need to copy in the contents of the file from [here](https://github.com/andrew8088/oh-my-zsh/blob/master/themes/doubleend.zsh-theme) and save.
+The terminal command above will create a new empty theme called doubleended. We now need to copy in the contents of the file from [here](https://raw.githubusercontent.com/wgriffioen/dotfiles/master/doubleend.zsh-theme) and save.
 
 The last action is to edit our config file and tell it to use our theme.
 
